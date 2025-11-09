@@ -126,7 +126,7 @@ def main():
                         use_container_width=True
                     )
                     
-                    st.success("✨ Style transfer complete!")
+                    st.success(" Style transfer complete!")
                     
                 except Exception as e:
                     st.error(f"Error during stylization: {str(e)}")
@@ -134,7 +134,13 @@ def main():
         st.info("Please upload an image to get started")
     
     st.divider()
-    st.caption("Model: hajar001/fast-neural-style-transfer from Hugging Face 🤗")
+    col1, col2, col3 = st.columns([1, 2, 1])
+    with col2:
+        st.link_button(
+            "🤗 View Model on Hugging Face",
+            "https://huggingface.co/hajar001/fast-neural-style-transfer",
+            use_container_width=True
+        )
 
 if __name__ == "__main__":
     main()
