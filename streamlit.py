@@ -126,7 +126,7 @@ def main():
                         use_container_width=True
                     )
                     
-                    st.success(" Style transfer complete!")
+                    st.success("Style transfer complete!")
                     
                 except Exception as e:
                     st.error(f"Error during stylization: {str(e)}")
